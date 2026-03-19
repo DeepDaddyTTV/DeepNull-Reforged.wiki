@@ -2,6 +2,8 @@
 
 This page covers how the main item-storage DeepNulls work.
 
+![DeepNull and tiers](images/deepnull-and-tiers.png)
+
 ## What a DeepNull Does
 
 A DeepNull stores items in internal slots. Each slot is dedicated to one item type at a time and can hold far more than a normal stack.

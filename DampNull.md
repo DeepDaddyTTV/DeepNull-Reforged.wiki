@@ -2,6 +2,8 @@
 
 DampNull is the fluid-focused counterpart to the DeepNull.
 
+![DampNull tanks and UI](images/dampnull.png)
+
 Instead of storing items by slot, it stores fluids by tank.
 
 ## What a DampNull Does

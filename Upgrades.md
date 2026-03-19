@@ -2,6 +2,8 @@
 
 Upgrades add special behaviors to DeepNulls. They are installed through the upgrade interface.
 
+![DeepNull upgrades](images/upgrades.png)
+
 ## Upgrade Overview
 
 | Upgrade | What It Does | Availability |

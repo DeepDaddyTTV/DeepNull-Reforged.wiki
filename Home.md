@@ -7,6 +7,8 @@ DeepNull Reforged is a NeoForge 1.21.1 port and expansion of the classic `/dev/n
 
 Both are items that can he held in your inventory and used to both store and directly use their contents.
 
+![DeepNull Reforged overview](images/home.gif)
+
 ## Contents
 
 - [DeepNull and Tiers](https://github.com/MMFQDEATH/DeepNull-Reforged/wiki/DeepNull-and-Tiers)
