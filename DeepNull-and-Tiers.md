@@ -72,6 +72,6 @@ Creative DeepNulls support locking and effectively infinite storage behavior. Th
 
 ## Related Pages
 
-- [Upgrades](./Upgrades.md)
-- [Controls, JEI, and Automation](./Controls-JEI-and-Automation.md)
-- [DampNull](./DampNull.md)
+- [Upgrades](https://github.com/MMFQDEATH/DeepNull-Reforged/wiki/Upgrades)
+- [Controls, JEI, and Automation](https://github.com/MMFQDEATH/DeepNull-Reforged/wiki/Controls,-JEI,-and-Automation)
+- [DampNull](https://github.com/MMFQDEATH/DeepNull-Reforged/wiki/DampNull)
