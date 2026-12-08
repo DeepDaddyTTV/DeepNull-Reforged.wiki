@@ -1,35 +1,14 @@
 # DeepNull Reforged
 
-![DeepNull Reforged](images/home.gif)
+## The wiki has moved
 
-DeepNull Reforged is a modern NeoForge rebuild and expansion of the classic portable void-style storage idea. It centers around two tools:
+The DeepNull Reforged wiki now lives at **[deepdaddyttv.github.io/DeepNull-Reforged](https://deepdaddyttv.github.io/DeepNull-Reforged/)**.
 
-- **DeepNulls** for item storage and direct item use
-- **DampNulls** for tank-based fluid storage
+The new wiki covers the latest version, with search and a page for every Null, upgrade and block. The pages here are no longer updated.
 
-The mod is built around active use, automation, docking, upgrades, quality-of-life systems, and now a dedicated Null Workbench for reduced-cost crafting, synchronization, and style customization.
-
-## Main Sections
-
-- [DeepNulls](DeepNulls): tier breakdown, storage capacity, supported upgrades, and crafting flow
-- [DampNulls](DampNulls): tank breakdown, fluid capabilities, supported upgrades, and crafting flow
-- [Upgrades](Upgrades): DeepNull and DampNull upgrade pages with per-upgrade notes
-- [Items](Items): utility blocks and crafting components
-- [Controls, JEI, and Automation](Controls-JEI-and-Automation): controls, transfers, JEI, and docking behavior
-- [Config and Settings](Config-and-Settings): client, common, and server config reference
-
-## Highlights
-
-- Massive portable item and fluid storage
-- Direct use of stored contents
-- Docking station automation
-- Null Workbench crafting, styling, and synchronization
-- GuideME item links with `G`
-- Client, common, and server config support
-
-## Quick Start
-
-1. Craft a DeepNull or DampNull tier.
-2. Open it from your hotbar or use it directly in hand.
-3. Select the slot or tank you want to use.
-4. Add upgrades to unlock the behaviors you want.
+- [DeepNulls](https://deepdaddyttv.github.io/DeepNull-Reforged/DeepNulls/)
+- [DampNulls](https://deepdaddyttv.github.io/DeepNull-Reforged/DampNulls/)
+- [Upgrades](https://deepdaddyttv.github.io/DeepNull-Reforged/Upgrades/)
+- [Items](https://deepdaddyttv.github.io/DeepNull-Reforged/Items/)
+- [Controls, JEI, and Automation](https://deepdaddyttv.github.io/DeepNull-Reforged/Controls-JEI-and-Automation/)
+- [Config and Settings](https://deepdaddyttv.github.io/DeepNull-Reforged/Config-and-Settings/)

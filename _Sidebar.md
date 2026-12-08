@@ -1,5 +1,7 @@
 # DeepNull Reforged Wiki
 
+**This wiki has moved to [deepdaddyttv.github.io/DeepNull-Reforged](https://deepdaddyttv.github.io/DeepNull-Reforged/).** The pages below are no longer updated.
+
 - [Home](Home)
 - [DeepNulls](DeepNulls)
 - [DampNulls](DampNulls)
